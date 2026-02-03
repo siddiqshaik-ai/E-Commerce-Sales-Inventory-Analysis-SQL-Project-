@@ -34,5 +34,5 @@ This project analyzes e-commerce sales data using **SQL** and **Power BI** to tr
 Helps stakeholders understand sales performance, identify high-performing products, and monitor profitability trends.
 
 ## 👤 Author
-**Your Name**  
+**SHAIK SIDDIQ AHAMMAD**  
 Aspiring Data Analyst | Business Intelligence
